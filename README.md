@@ -1,6 +1,6 @@
 <p align="center">
   <b>CONNECT AI LAB</b> · AI education for everyone · 모두를 위한 AI 교육<br>
-  <a href="https://www.youtube.com/@CONNECT-AI-LAB">YouTube: CONNECT AI LAB</a> · <a href="https://www.aicitybuilders.com/vibecoding">Course: Visual Vibe Coding</a> · <a href="README.ko.md">한국어</a>
+  <a href="https://wonseokjung.github.io/connect-ai-three/"><b>Live catalog</b></a> · <a href="https://www.youtube.com/@CONNECT-AI-LAB">YouTube: CONNECT AI LAB</a> · <a href="https://www.aicitybuilders.com/vibecoding">Course: Visual Vibe Coding</a> · <a href="README.ko.md">한국어</a>
 </p>
 
 # connect-ai-three
@@ -333,7 +333,7 @@ npx github:wonseokjung/connect-ai-three new "neon club sign 'NIGHT CLUB'"
 npx github:wonseokjung/connect-ai-three make my-shop          # self-check, web page, video, still sheet, report
 ```
 
-**[Open the catalog page](docs/index.html)**: a live scene you can drag at the top, all 136 items as living clips, the demos, and a prompt to copy for each one.
+**[Open the catalog page](https://wonseokjung.github.io/connect-ai-three/)**: a live scene you can drag at the top, all 136 items as living clips, the demos, and a prompt to copy for each one.
 
 **One scene spec. Two outputs. A self-check.** You (or your coding agent) write one small `scene.json`: camera, lights, objects, motion, finish. The tool turns it into an interactive web page that runs in any browser **and** a video that is the same picture, frame for frame. Before it hands anything over it checks its own work: blank frames, objects out of view, a covered face, draw calls, texture sizes, phone framing, WebGL leaks.
 
